@@ -1,16 +1,16 @@
-## Hi there 👋
+im adhithya ragavan.
+2nd-year B.Tech IT at NITK Surathkal. I work on compilers and GPUs.
 
-<!--
-**adhithyaragavan/adhithyaragavan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## What I'm working on
+- **DHIR** (IIT Madras, with Prof. Rupesh Nasre's group): an MLIR dialect for distributed heterogeneous computing that lowers to MPI
+- **HPX**: 5 merged PRs (remote `hpx::async`, a UBSan-found UB fix, SIMD/EVE fixes, C++26 contract preconditions)
+- **[gpgpu-autoparallel](https://github.com/adhithyaragavan/gpgpu-autoparallel)**: a Clang LibTooling auto-parallelizer with a calibrated cost model that picks GPU, CPU threads or sequential per loop
 
-Here are some ideas to get you started:
+## Exploring
+- **Kassay**: an early-stage idea for a hard-to-game benchmark that tests AI-generated GPU kernels
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Interests
+Compilers (LLVM/MLIR) · GPU programming · C++
+
+## Reach me
+adhithya.ragavan07@gmail.com · [LinkedIn](https://www.linkedin.com/in/ACoAAEZ9DUoBAd3C2c2L4Th5078O3zxZLoP_oaA)
