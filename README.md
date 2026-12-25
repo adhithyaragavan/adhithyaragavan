@@ -3,10 +3,6 @@ im adhithya ragavan.
 
 ## What I'm working on
 - **DHIR** (IIT Madras, with Prof. Rupesh Nasre's group): an MLIR dialect for distributed heterogeneous computing that lowers to MPI
-- **HPX**: 5 merged PRs (remote `hpx::async`, a UBSan-found UB fix, SIMD/EVE fixes, C++26 contract preconditions)
-- **[gpgpu-autoparallel](https://github.com/adhithyaragavan/gpgpu-autoparallel)**: a Clang LibTooling auto-parallelizer with a calibrated cost model that picks GPU, CPU threads or sequential per loop
-
-## Exploring
 - **Kassay**: an early-stage idea for a hard-to-game benchmark that tests AI-generated GPU kernels
 
 ## Interests
